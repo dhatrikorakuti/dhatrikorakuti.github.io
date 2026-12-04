@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dhatri Priya | Data Science Portfolio</title>
+<style>
+:root{--bg:#fff;--ink:#000;--mute:#555;--rule:#d4d4d4;--tint:#f4f4f4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--ink:#fff;--mute:#a8a8a8;--rule:#333;--tint:#151515}}
+:root[data-theme="dark"]{--bg:#000;--ink:#fff;--mute:#a8a8a8;--rule:#333;--tint:#151515}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:var(--ink);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.sans,nav,.meta,dt,summary,.btn,.chip,.fact span,footer,.lbl{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav div{max-width:880px;margin:0 auto;padding:12px 22px;display:flex;align-items:center;gap:6px 20px;flex-wrap:wrap;font-size:14px}
+nav b{margin-right:auto;font-size:15px}
+nav a{text-decoration:none;color:var(--mute)}
+nav a:hover{color:var(--ink);text-decoration:underline}
+nav button{background:none;border:1px solid var(--rule);color:var(--ink);border-radius:6px;padding:4px 10px;font:13px system-ui,sans-serif;cursor:pointer}
+main{max-width:880px;margin:0 auto;padding:56px 22px 72px}
+h1{font-size:clamp(46px,10vw,88px);line-height:.98;letter-spacing:-.025em;margin:0 0 12px;font-weight:700}
+.role{font-size:20px;color:var(--mute);margin:0 0 22px}
+h2{font-size:26px;line-height:1.2;margin:68px 0 8px;padding-top:14px;border-top:2px solid var(--ink)}
+.sub{color:var(--mute);margin:0 0 22px;max-width:40em}
+p{margin:0 0 14px}
+.lead{font-size:20px;line-height:1.55;max-width:36em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-block;padding:10px 18px;border:1.5px solid var(--ink);border-radius:6px;font-size:15px;text-decoration:none;font-weight:600}
+.btn.fill{background:var(--ink);color:var(--bg)}
+.btn:hover{text-decoration:underline}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border:1px solid var(--ink);margin-top:40px}
+.fact{padding:16px 14px;border-right:1px solid var(--rule)}
+.fact:last-child{border-right:0}
+.fact strong{display:block;font-size:30px;line-height:1.1}
+.fact span{font-size:13px;color:var(--mute)}
+.meta{color:var(--mute);font-size:14px}
+.row{display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:baseline;padding:8px 0}
+.row .meta{text-align:right}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px;padding:0;list-style:none}
+.chip{font-size:13px;border:1px solid var(--rule);border-radius:99px;padding:2px 10px;background:var(--tint)}
+.proj{border:1px solid var(--rule);margin-bottom:18px}
+.proj summary{cursor:pointer;list-style:none;padding:18px 20px;display:grid;grid-template-columns:1fr auto;gap:4px 16px}
+.proj summary::-webkit-details-marker{display:none}
+.proj summary strong{font-size:19px;font-family:Georgia,serif}
+.proj summary .meta{text-align:right;white-space:nowrap}
+.proj summary .one{grid-column:1/-1;color:var(--mute);font:15px/1.5 system-ui,sans-serif}
+.proj summary::after{content:"Show details +";grid-column:1/-1;font-size:13px;font-weight:600}
+.proj[open] summary::after{content:"Hide details \2212"}
+.body{padding:0 20px 20px;border-top:1px solid var(--rule)}
+.body h4{font:600 14px system-ui,sans-serif;margin:18px 0 4px}
+.body ul{margin:0;padding-left:20px}
+.body li{margin-bottom:5px}
+dl{margin:0}
+dl div{display:grid;grid-template-columns:160px 1fr;gap:4px 16px;padding:10px 0;border-bottom:1px solid var(--rule)}
+dt{font-weight:600;font-size:15px}
+dd{margin:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+ul.plain{padding-left:20px;margin:0 0 14px}
+ul.plain li{margin-bottom:7px}
+h3{font-size:19px;margin:0}
+.contact a.big{font-size:22px}
+footer{margin-top:72px;padding-top:16px;border-top:1px solid var(--rule);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media (max-width:620px){dl div,.two{grid-template-columns:1fr}.row{grid-template-columns:1fr}.row .meta{text-align:left}.fact{border-right:0;border-bottom:1px solid var(--rule)}.proj summary{grid-template-columns:1fr}.proj summary .meta{text-align:left}}
+@media print{nav button{display:none}.proj .body{display:block}}
+.help{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:8px 0 0}
+.help div{border:1px solid var(--rule);padding:16px}
+.help h3{font-size:17px;margin:0 0 6px}
+.help p{font:15px/1.5 system-ui,sans-serif;color:var(--mute);margin:0}
+.steps{list-style:none;counter-reset:s;margin:8px 0 0;padding:0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.steps li::before{content:counter(s);font:700 15px system-ui,sans-serif;width:28px;height:28px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center}
+.steps strong{display:block}
+.steps span{color:var(--mute);font:15px/1.5 system-ui,sans-serif}
+.copy{margin-left:10px;background:none;border:1px solid var(--rule);color:var(--ink);border-radius:6px;padding:4px 12px;font:13px system-ui,sans-serif;cursor:pointer}
+.res{border-collapse:collapse;margin:6px 0 4px;font:15px system-ui,sans-serif}
+.res th,.res td{border:1px solid var(--rule);padding:6px 16px;text-align:left}
+.res th{background:var(--tint)}
+</style>
+</head>
+<body>
+<nav><div><b>Dhatri Priya</b>
+<a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
+<button id="t" aria-label="Switch between light and dark">Light / dark</button></div></nav>
+<main>
+<header>
+<h1>Dhatri Priya</h1>
+<p class="role">Data science student | Aspiring data analyst | Hyderabad, India</p>
+<p class="lead">I turn raw data into answers people can act on. I work in SQL and Python, from cleaning and validating messy datasets to exploring them and building models.</p>
+<div class="cta">
+<a class="btn fill" href="#projects">View my projects</a>
+<a class="btn" href="https://github.com/dhatrikorakuti">GitHub profile</a>
+<a class="btn" href="https://www.linkedin.com/in/dhatri-priya-b72b7a372">LinkedIn</a>
+<a class="btn" href="mailto:dhatrikorakuti@gmail.com">Email me</a>
+</div>
+<div class="facts">
+<div class="fact"><strong>2M+</strong><span>cloud VM records analyzed</span></div>
+<div class="fact"><strong>22</strong><span>business questions answered in SQL</span></div>
+<div class="fact"><strong>2nd</strong><span>place, Hack Your Path 7.0</span></div>
+<div class="fact"><strong>8.25</strong><span>CGPA, B.Tech CSE</span></div>
+</div>
+</header>
+
+<section id="about">
+<h2>About me</h2>
+<p>I’m pursuing two B.Tech degrees at Hyderabad Institute of Technology and Management: Computer Science and Engineering (CGPA 8.25) and Data Science (CGPA 8.00). I like the full path from a raw table to a clear finding: checking data quality, asking the right question, writing the query, and explaining the result.</p>
+<p>My projects cover SQL analysis at scale, machine learning for network resource allocation with privacy-preserving training, and an AI-powered 3D visualization platform that I’m building now. Outside class, I lead the IEEE Student Branch at HITAM and have hosted an international conference, so I’m used to explaining technical ideas to mixed audiences.</p>
+<p><strong>Looking for:</strong> data analyst internships and entry-level roles where I can work on real data and learn from a team.</p>
+</section>
+
+<section id="help">
+<h2>How I can help a team</h2>
+<p class="sub">What I’ve practiced in my projects and can start doing from day one.</p>
+<div class="help">
+<div><h3>Clean and validate data</h3><p>Find missing values, duplicates and quality problems before they distort results.</p></div>
+<div><h3>Answer questions with SQL</h3><p>Write queries with aggregation, CASE logic, grouping and filtering to answer business questions.</p></div>
+<div><h3>Explore and visualize</h3><p>Use Pandas, Matplotlib and Seaborn to find patterns and show them clearly.</p></div>
+<div><h3>Build and evaluate models</h3><p>Train regression and classification models with scikit-learn and check them with the right metrics.</p></div>
+</div>
+</section>
+
+<section id="process">
+<h2>How I work with data</h2>
+<p class="sub">The steps I follow on every project, in this order.</p>
+<ol class="steps">
+<li><div><strong>Understand the question</strong><span>Know what decision the analysis supports before touching the data.</span></div></li>
+<li><div><strong>Check and clean the data</strong><span>Look for missing values, duplicates and wrong types, and fix them first.</span></div></li>
+<li><div><strong>Explore</strong><span>Run exploratory analysis to see distributions, trends and outliers.</span></div></li>
+<li><div><strong>Analyze or model</strong><span>Answer the question with SQL, or build and evaluate a model when prediction is needed.</span></div></li>
+<li><div><strong>Explain the result</strong><span>Share clear findings and next steps that a non-technical person can use.</span></div></li>
+</ol>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<p class="sub">Three projects, each with code on GitHub. Open any card for the approach, the tools and a link to the repository.</p>
+
+<details class="proj" open>
+<summary><strong>Cloud Virtual Machine Performance Analysis</strong><span class="meta">Aug 2026</span><span class="one">SQL analysis of about 2 million cloud VM records to find how resources, power and performance relate.</span></summary>
+<div class="body">
+<ul class="chips"><li class="chip">PostgreSQL</li><li class="chip">SQL</li><li class="chip">EDA</li><li class="chip">Data cleaning</li></ul>
+<h4>The problem</h4>
+<p>Cloud providers need to understand how VMs use CPU, memory and power so they can allocate resources efficiently and cut energy waste.</p>
+<h4>What I did</h4>
+<ul>
+<li>Loaded and analyzed about 2 million VM records in PostgreSQL.</li>
+<li>Cleaned and validated the data: handled missing values, checked for duplicates and fixed quality issues before analysis.</li>
+<li>Ran exploratory data analysis and answered 22 business questions using CASE, GROUP BY, ORDER BY, aggregate functions and filtering.</li>
+<li>Produced insights on CPU usage, memory usage, power consumption, execution time, task performance and energy efficiency to support cloud resource optimization.</li>
+</ul>
+<h4>What I learned</h4>
+<p>At this scale, data quality decides whether any result can be trusted, so validation came before every analysis step.</p>
+<p><a class="btn" href="https://github.com/dhatrikorakuti/Cloud-VM-Performance-Analysis-SQL">View repository on GitHub</a></p>
+</div>
+</details>
+
+<details class="proj">
+<summary><strong>Federated Learning Network Analytics</strong><span class="meta">Aug 2026</span><span class="one">A machine learning model that predicts 5G network resource allocation, trained in a simulated federated setup.</span></summary>
+<div class="body">
+<ul class="chips"><li class="chip">Python</li><li class="chip">Pandas</li><li class="chip">NumPy</li><li class="chip">scikit-learn</li><li class="chip">Random Forest</li></ul>
+<h4>The problem</h4>
+<p>Network operators want to predict how much resource each part of a 5G network needs, but the data can be sensitive and spread across many sources. Federated learning trains a shared model without moving the raw data.</p>
+<h4>What I did</h4>
+<ul>
+<li>Built a Random Forest Regression model to predict 5G network resource allocation.</li>
+<li>Prepared the data: preprocessing, missing value handling, feature engineering and exploratory data analysis.</li>
+<li>Simulated federated learning by splitting the dataset across multiple clients. Each client trained its own local Random Forest, and the predictions were combined while each client’s data stayed separate.</li>
+<li>Evaluated the model with regression metrics and used feature importance to see which inputs matter most and to improve accuracy.</li>
+</ul>
+<h4>Data</h4>
+<p>Application type, signal strength, latency, required bandwidth and allocated bandwidth, with resource allocation as the target.</p>
+<h4>Exploratory analysis</h4>
+<p>Correlation heatmap, feature distributions, boxplots, scatter plots, application-wise analysis and feature importance.</p>
+<h4>Model results</h4>
+<table class="res"><tr><th>Metric</th><th>Value</th></tr><tr><td>MAE</td><td>2.3351</td></tr><tr><td>RMSE</td><td>3.3329</td></tr><tr><td>R² score</td><td>0.8620</td></tr></table>
+<p class="meta">The model explains about 86% of the variation in resource allocation.</p>
+<h4>Next steps</h4>
+<p>Use the Flower (FLWR) framework for real federated learning, deploy the model with Streamlit, try deep learning models, and train on larger real-world telecom datasets.</p>
+<p><a class="btn" href="https://github.com/dhatrikorakuti/Federated-Learning-Network-Analytics">View repository on GitHub</a></p>
+</div>
+</details>
+
+<details class="proj">
+<summary><strong>CAL: AI-Powered 3D Data Visualization Platform</strong><span class="meta">Oct 2026 – present</span><span class="one">A platform in development that turns complex datasets into interactive 3D environments.</span></summary>
+<div class="body">
+<ul class="chips"><li class="chip">AI</li><li class="chip">3D visualization</li><li class="chip">Data exploration</li></ul>
+<h4>The idea</h4>
+<p>Tables and flat charts hide patterns in complex data. CAL aims to make exploration more intuitive by showing datasets as interactive, realistic visual environments.</p>
+<h4>Status</h4>
+<p>In active development. The repository shows the current progress.</p>
+<p><a class="btn" href="https://github.com/dhatrikorakuti/CARL">View repository on GitHub</a></p>
+</div>
+</details>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<p class="sub">Grouped by what I use them for.</p>
+<dl>
+<div><dt>Languages</dt><dd>Python, SQL, C, C++</dd></div>
+<div><dt>Database</dt><dd>PostgreSQL</dd></div>
+<div><dt>Analysis and visualization</dt><dd>Pandas, NumPy, Matplotlib, Seaborn, MS-Excel, exploratory data analysis, data analytics</dd></div>
+<div><dt>Machine learning</dt><dd>scikit-learn, data preprocessing, feature engineering, statistical modeling, regression, classification, Random Forest, K-Nearest Neighbors, model evaluation</dd></div>
+<div><dt>Tools</dt><dd>Git, GitHub, Jupyter Notebook, VS Code, Google Colab</dd></div>
+<div><dt>AI tools</dt><dd>ChatGPT, Claude, Cursor, Gemini, DeepSeek</dd></div>
+<div><dt>Languages spoken</dt><dd>English, Hindi, Telugu</dd></div>
+</dl>
+</section>
+
+<section id="experience">
+<h2>Leadership and experience</h2>
+<div class="row"><h3>Secretary, IEEE Student Branch, HITAM</h3><span class="meta">2026 – present</span></div>
+<ul class="plain">
+<li>Lead and coordinate branch activities, technical events and student engagement.</li>
+<li>Work with faculty, student volunteers and organizing committees to run IEEE events.</li>
+<li>Promote technical learning through workshops, seminars and networking.</li>
+</ul>
+<div class="row"><h3>Anchor and Master of Ceremonies, GSEACT 2026</h3><span class="meta">International Conference</span></div>
+<ul class="plain">
+<li>Hosted the conference, introduced keynote speakers and kept the technical sessions on schedule.</li>
+</ul>
+<div class="row"><h3>Hackathons</h3><span class="meta">Hack Your Path 6.0 and 7.0</span></div>
+<ul class="plain">
+<li>2nd position at Hack Your Path 7.0, an AI/Tech hackathon.</li>
+<li>Participated in Hack Your Path 6.0.</li>
+</ul>
+</section>
+
+<section id="credentials">
+<h2>Education and certifications</h2>
+<div class="two">
+<div>
+<h3 style="margin-bottom:8px">Education</h3>
+<p class="meta" style="margin-bottom:4px">Hyderabad Institute of Technology and Management</p>
+<p><strong>B.Tech, Computer Science and Engineering</strong><br><span class="meta">2024 – 2028 | CGPA 8.25/10</span></p>
+<p><strong>B.Tech, Data Science</strong><br><span class="meta">2024 – 2027 | CGPA 8.00/10</span></p>
+</div>
+<div>
+<h3 style="margin-bottom:8px">Certifications</h3>
+<ul class="plain">
+<li>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate</li>
+<li>Oracle Cloud Infrastructure 2025 Certified Data Foundations Associate</li>
+<li>Deloitte Australia, Data Analytics Job Simulation</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact</h2>
+<p class="sub">I’m open to data analyst internships and entry-level roles. Email is the quickest way to reach me.</p>
+<p><a class="big" href="mailto:dhatrikorakuti@gmail.com">dhatrikorakuti@gmail.com</a><button class="copy" id="cp">Copy email</button></p>
+<div class="cta">
+<a class="btn fill" href="mailto:dhatrikorakuti@gmail.com">Send an email</a>
+<a class="btn" href="https://github.com/dhatrikorakuti">See my GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/dhatri-priya-b72b7a372">Connect on LinkedIn</a>
+</div>
+</section>
+
+<footer><span>© 2026 Dhatri Priya</span><a href="#top" onclick="window.scrollTo(0,0);return false">Back to top</a></footer>
+</main>
+<script>
+(function(){var r=document.documentElement;
+document.getElementById('t').addEventListener('click',function(){
+var d=r.getAttribute('data-theme')?r.getAttribute('data-theme')==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+r.setAttribute('data-theme',d?'light':'dark');});
+var c=document.getElementById('cp');c.addEventListener('click',function(){
+function ok(){c.textContent='Copied';setTimeout(function(){c.textContent='Copy email'},1800)}
+try{navigator.clipboard.writeText('dhatrikorakuti@gmail.com').then(ok,function(){c.textContent='Press and copy the address'})}catch(e){c.textContent='Press and copy the address'}});})();
+</script>
+</body>
+</html>
